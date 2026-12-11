@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-01.png" width="100%" alt="USYTech Business Portfolio 2027">
+  <img src="./USYTech%20Business%20Portfolio%202027-01.png" width="100%" alt="USYTech Business Portfolio 2027">
 </p>
 
 <h1 align="center">USYTech Business Portfolio 2027</h1>
@@ -35,100 +35,19 @@ From business discovery and product design to software engineering, deployment, 
 
 Explore our complete business portfolio, engineering capabilities, industry expertise, digital transformation projects, and proprietary software products.
 
-### About USYTech
-
 <p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-02.png" width="100%" alt="About USYTech">
+  <a href="./USYTech%20Business%20Portfolio%202027.pdf">
+    <img src="https://img.shields.io/badge/View_Business_Portfolio-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Business Portfolio">
+  </a>
+  <a href="https://github.com/usytech-technologies/business-portfolio/raw/refs/heads/main/USYTech%20Business%20Portfolio%202027.pdf">
+    <img src="https://img.shields.io/badge/Download_PDF-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Business Portfolio">
+  </a>
 </p>
 
-### Our Leadership
-
 <p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-03.png" width="100%" alt="USYTech Leadership">
-</p>
-
-### Digital Health & Patient Access
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-04.png" width="100%" alt="Digital Health and Patient Access">
-</p>
-
-### Clinical Research, Interoperability & AI
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-05.png" width="100%" alt="Clinical Research and AI">
-</p>
-
-### Applied AI & Agentic Systems
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-06.png" width="100%" alt="Applied AI and Agentic Systems">
-</p>
-
-### Mobile Engineering
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-07.png" width="100%" alt="Mobile Engineering">
-</p>
-
-### EagleRider Digital Transformation
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-08.png" width="100%" alt="EagleRider Digital Transformation">
-</p>
-
-### EagleRider Enterprise Operations & Finance
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-09.png" width="100%" alt="EagleRider Enterprise Operations and Finance">
-</p>
-
-### Digital Commerce & Financial Integrations
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-10.png" width="100%" alt="Digital Commerce and Financial Integrations">
-</p>
-
-### Enterprise Platforms, Data & BI
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-11.png" width="100%" alt="Enterprise Platforms Data and BI">
-</p>
-
-### Education, Media & Digital Experiences
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-12.png" width="100%" alt="Education Media and Digital Experiences">
-</p>
-
-### Our In-House Products
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-13.png" width="100%" alt="USYTech In-House Products">
-</p>
-
-### Cloud, DevOps, Security & Reliability
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-14.png" width="100%" alt="Cloud DevOps Security and Reliability">
-</p>
-
-### Our Engineering Process
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-15.png" width="100%" alt="Our Engineering Process">
-</p>
-
-### Why USYTech
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-16.png" width="100%" alt="Why USYTech">
-</p>
-
-### Let's Talk
-
-<p align="center">
-  <img src="USYTech%20Business%20Portfolio%202027-17.png" width="100%" alt="Connect with USYTech">
+  <a href="#our-proprietary-software-products">Explore Our Products</a> |
+  <a href="#complete-business-portfolio">Explore Our Portfolio</a> |
+  <a href="#connect-with-usytech">Contact Us</a>
 </p>
 
 ---
@@ -140,7 +59,7 @@ Seven in-house software products developed by USYTech and Rover Engineering, dem
 ### 01. Too Many Tomatoes
 
 <p align="center">
-  <img src="Too%20Many%20Tomatoes%20Product%20Showcase.png" width="100%" alt="Too Many Tomatoes">
+  <img src="./Too%20Many%20Tomatoes%20Product%20Showcase.png" width="100%" alt="Too Many Tomatoes">
 </p>
 
 An AI-powered gardening journal that combines plant image analysis with digital garden tracking, helping users document plant growth and manage their gardening activities.
@@ -152,7 +71,7 @@ An AI-powered gardening journal that combines plant image analysis with digital 
 ### 02. Sheep
 
 <p align="center">
-  <img src="USYTech%20Sheep%20App%20Marketing%20Poster.png" width="100%" alt="Sheep">
+  <img src="./USYTech%20Sheep%20App%20Marketing%20Poster.png" width="100%" alt="Sheep">
 </p>
 
 A mobile flock management and lambing tracking application designed to help farmers organize livestock records and simplify everyday farm management.
@@ -164,7 +83,7 @@ A mobile flock management and lambing tracking application designed to help farm
 ### 03. Kitchen Sink
 
 <p align="center">
-  <img src="Kitchen%20Sink_%20Sun%20Tracking%20%26%20Carbon%20Awareness.png" width="100%" alt="Kitchen Sink">
+  <img src="./Kitchen%20Sink_%20Sun%20Tracking%20%26%20Carbon%20Awareness.png" width="100%" alt="Kitchen Sink">
 </p>
 
 An intelligent mobile application combining sun tracking, location-based mapping, golden-hour insights, and AI-powered carbon logging.
@@ -174,7 +93,7 @@ An intelligent mobile application combining sun tracking, location-based mapping
 ### 04. Nexus
 
 <p align="center">
-  <img src="Nexus%20AI%20Testing%20Platform%20Poster.png" width="100%" alt="Nexus">
+  <img src="./Nexus%20AI%20Testing%20Platform%20Poster.png" width="100%" alt="Nexus">
 </p>
 
 An AI-powered software testing platform that combines natural-language test instructions, intelligent automation, and human-in-the-loop workflows to support quality assurance.
@@ -184,7 +103,7 @@ An AI-powered software testing platform that combines natural-language test inst
 ### 05. Calendar Sync
 
 <p align="center">
-  <img src="Neon%20Calendar%20Sync%20Dashboard.png" width="100%" alt="Calendar Sync">
+  <img src="./Neon%20Calendar%20Sync%20Dashboard.png" width="100%" alt="Calendar Sync">
 </p>
 
 A rule-based calendar synchronization solution designed to automate scheduling coordination and synchronize events across multiple calendars.
@@ -194,7 +113,7 @@ A rule-based calendar synchronization solution designed to automate scheduling c
 ### 06. Rover Planet
 
 <p align="center">
-  <img src="Rover%20Planet%20Sustainable%20Lifestyle%20Showcase.png" width="100%" alt="Rover Planet">
+  <img src="./Rover%20Planet%20Sustainable%20Lifestyle%20Showcase.png" width="100%" alt="Rover Planet">
 </p>
 
 A sustainable lifestyle mobile platform delivering curated environmental content and promoting awareness of sustainable everyday living.
@@ -204,10 +123,124 @@ A sustainable lifestyle mobile platform delivering curated environmental content
 ### 07. Logio
 
 <p align="center">
-  <img src="Logio%20AI%20Executive%20Insights%20Showcase.png" width="100%" alt="Logio">
+  <img src="./Logio%20AI%20Executive%20Insights%20Showcase.png" width="100%" alt="Logio">
 </p>
 
 An AI-powered engineering intelligence platform that transforms project delivery data into executive insights, helping teams identify risks and understand delivery performance.
+
+---
+
+## Complete Business Portfolio
+
+Explore our 2027 business portfolio, showcasing our engineering capabilities, leadership, industry experience, technology solutions, and long-term partnerships.
+
+### 01. USYTech Business Portfolio 2027
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-01.png" width="100%" alt="USYTech Business Portfolio Cover">
+</p>
+
+### 02. About USYTech
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-02.png" width="100%" alt="About USYTech">
+</p>
+
+### 03. Our Leadership
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-03.png" width="100%" alt="USYTech Leadership">
+</p>
+
+### 04. Digital Health & Patient Access
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-04.png" width="100%" alt="Digital Health and Patient Access">
+</p>
+
+### 05. Clinical Research, Interoperability & AI
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-05.png" width="100%" alt="Clinical Research and AI">
+</p>
+
+### 06. Applied AI & Agentic Systems
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-06.png" width="100%" alt="Applied AI and Agentic Systems">
+</p>
+
+### 07. Mobile Engineering
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-07.png" width="100%" alt="Mobile Engineering">
+</p>
+
+### 08. EagleRider Digital Transformation
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-08.png" width="100%" alt="EagleRider Digital Transformation">
+</p>
+
+### 09. EagleRider Enterprise Operations & Finance
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-09.png" width="100%" alt="EagleRider Enterprise Operations and Finance">
+</p>
+
+### 10. Digital Commerce & Financial Integrations
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-10.png" width="100%" alt="Digital Commerce and Financial Integrations">
+</p>
+
+### 11. Enterprise Platforms, Data & BI
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-11.png" width="100%" alt="Enterprise Platforms Data and BI">
+</p>
+
+### 12. Education, Media & Digital Experiences
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-12.png" width="100%" alt="Education Media and Digital Experiences">
+</p>
+
+### 13. Our In-House Products
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-13.png" width="100%" alt="USYTech In-House Products">
+</p>
+
+### 14. Portfolio — Page 14
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-14.png" width="100%" alt="USYTech Business Portfolio Page 14">
+</p>
+
+### 15. Portfolio — Page 15
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-15.png" width="100%" alt="USYTech Business Portfolio Page 15">
+</p>
+
+### 16. Portfolio — Page 16
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-16.png" width="100%" alt="USYTech Business Portfolio Page 16">
+</p>
+
+### 17. Let's Talk
+
+<p align="center">
+  <img src="./USYTech%20Business%20Portfolio%202027-17.png" width="100%" alt="Connect with USYTech">
+</p>
+
+<p align="center">
+  <a href="./USYTech%20Business%20Portfolio%202027.pdf">
+    <img src="https://img.shields.io/badge/View_Complete_Portfolio-PDF-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Complete Portfolio">
+  </a>
+</p>
 
 ---
 
@@ -224,6 +257,20 @@ An AI-powered engineering intelligence platform that transforms project delivery
 - Cloud Architecture, DevOps & Security
 - Quality Assurance & Software Testing
 - Long-Term Engineering Support
+
+---
+
+## Industries We Serve
+
+- Healthcare
+- Clinical Research
+- Travel, Rental & Mobility
+- Digital Commerce
+- Financial Integrations
+- Enterprise Solutions
+- Education
+- Media & Digital Experiences
+- Restaurants & Food Technology
 
 ---
 
